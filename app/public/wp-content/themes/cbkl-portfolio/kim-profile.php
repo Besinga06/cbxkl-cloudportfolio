@@ -146,67 +146,16 @@ get_header();
 
         <div class="kimberly-education-timeline">
 
-            <!-- ELEMENTARY -->
-            <div class="kimberly-education-item">
-                <div class="kimberly-education-icon">🎓</div>
-                <div class="kimberly-education-card">
-                    <img src="<?php echo get_theme_file_uri('/images/elementary-logo.png'); ?>"
-                        alt="Elementary School Logo"
-                        class="kimberly-school-logo">
-                    <div class="kimberly-education-info">
-                        <span class="kimberly-education-level">ELEMENTARY</span>
-                        <h3>Sample Elementary School</h3>
-                        <span class="kimberly-education-date">School Year: 2010–2016</span>
-                        <span class="kimberly-education-status graduated-status">
-                            <span class="status-dot"></span> Graduated
-                        </span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- JUNIOR HIGH SCHOOL -->
-            <div class="kimberly-education-item">
-                <div class="kimberly-education-icon">🎓</div>
-                <div class="kimberly-education-card">
-                    <img src="<?php echo get_theme_file_uri('/images/junior-high-logo.png'); ?>"
-                        alt="Junior High School Logo"
-                        class="kimberly-school-logo">
-                    <div class="kimberly-education-info">
-                        <span class="kimberly-education-level">JUNIOR HIGH SCHOOL</span>
-                        <h3>Sample National High School</h3>
-                        <span class="kimberly-education-date">School Year: 2016–2020</span>
-                        <span class="kimberly-education-status graduated-status">
-                            <span class="status-dot"></span> Graduated
-                        </span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- SENIOR HIGH SCHOOL -->
-            <div class="kimberly-education-item">
-                <div class="kimberly-education-icon">🎓</div>
-                <div class="kimberly-education-card">
-                    <img src="<?php echo get_theme_file_uri('/images/senior-high-logo.png'); ?>"
-                        alt="Senior High School Logo"
-                        class="kimberly-school-logo">
-                    <div class="kimberly-education-info">
-                        <span class="kimberly-education-level">SENIOR HIGH SCHOOL</span>
-                        <h3>Sample Senior High School</h3>
-                        <span class="kimberly-education-date">School Year: 2020–2022</span>
-                        <span class="kimberly-education-status graduated-status">
-                            <span class="status-dot"></span> Graduated
-                        </span>
-                    </div>
-                </div>
-            </div>
-
             <!-- COLLEGE -->
             <div class="kimberly-education-item">
                 <div class="kimberly-education-icon">🎓</div>
                 <div class="kimberly-education-card">
-                    <img src="<?php echo get_theme_file_uri('/images/occ-logo.png'); ?>"
-                        alt="Opol Community College Logo"
-                        class="kimberly-school-logo">
+                    <div class="kimberly-school-logo">
+                        <img
+                            src="<?php echo esc_url(includes_url('images/OCCLOgo.jpg')); ?>"
+                            alt="Opol Community College Logo"
+                            loading="lazy">
+                    </div>
                     <div class="kimberly-education-info">
                         <span class="kimberly-education-level">COLLEGE</span>
                         <h3>Opol Community College</h3>
@@ -217,6 +166,75 @@ get_header();
                     </div>
                 </div>
             </div>
+
+
+            <!-- SENIOR HIGH SCHOOL -->
+            <div class="kimberly-education-item">
+                <div class="kimberly-education-icon">🎓</div>
+                <div class="kimberly-education-card">
+                    <div class="kimberly-school-logo">
+                        <img
+                            src="<?php echo esc_url(includes_url('images/ONTSSHS.jpg')); ?>"
+                            alt="Opol National Senior Technical School Logo"
+                            loading="lazy">
+                    </div>
+                    <div class="kimberly-education-info">
+                        <span class="kimberly-education-level">SENIOR HIGH SCHOOL</span>
+                        <h3>ONSTS</h3>
+                        <span class="kimberly-education-date">School Year: 2021–2022</span>
+                        <span class="kimberly-education-status graduated-status">
+                            <span class="status-dot"></span> Graduated
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <!-- JUNIOR HIGH SCHOOL -->
+            <div class="kimberly-education-item">
+                <div class="kimberly-education-icon">🎓</div>
+                <div class="kimberly-education-card">
+                    <div class="kimberly-school-logo">
+                        <img
+                            src="<?php echo esc_url(includes_url('images/ONTS.jpg')); ?>"
+                            alt="ONSTS Junior High School Logo"
+                            loading="lazy">
+                    </div>
+                    <div class="kimberly-education-info">
+                        <span class="kimberly-education-level">JUNIOR HIGH SCHOOL</span>
+                        <h3>ONSTS</h3>
+                        <span class="kimberly-education-date">School Year: 2019–2020</span>
+                        <span class="kimberly-education-status graduated-status">
+                            <span class="status-dot"></span> Graduated
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <!-- ELEMENTARY -->
+            <div class="kimberly-education-item">
+                <div class="kimberly-education-icon">🎓</div>
+                <div class="kimberly-education-card">
+                    <div class="kimberly-school-logo">
+                        <img
+                            src="<?php echo esc_url(includes_url('images/Opol Central.jpg')); ?>"
+                            alt="Central School Logo"
+                            loading="lazy">
+                    </div>
+                    <div class="kimberly-education-info">
+                        <span class="kimberly-education-level">ELEMENTARY</span>
+                        <h3>Opol Central School</h3>
+                        <span class="kimberly-education-date">School Year: 2014–2015</span>
+                        <span class="kimberly-education-status graduated-status">
+                            <span class="status-dot"></span> Graduated
+                        </span>
+                    </div>
+                </div>
+            </div>
+
 
         </div>
     </section>
@@ -283,8 +301,8 @@ get_header();
 
                 <div class="kimberly-project-image">
                     <img
-                        src="PASTE_FLOOD_PROJECT_IMAGE_URL_HERE"
-                        alt="IoT Flood Monitoring System"
+                        src="<?php echo esc_url(includes_url('images/Smart Water Safety Drop Icon.png')); ?>"
+                        alt="IOT Flood Monitoring System"
                         loading="lazy">
                 </div>
 
@@ -309,8 +327,10 @@ get_header();
                         <span>Documentation</span>
                     </div>
 
-                    <a href="#"
-                        class="kimberly-project-link">
+                    <a href="https://drive.google.com/file/d/18q6lGP2L1J7J05F7ao5YrKK_Bytt1NJ9/view?usp=sharing"
+                        class="kimberly-project-link"
+                        target="_blank"
+                        rel="noopener noreferrer">
                         View Research →
                     </a>
 
@@ -319,45 +339,6 @@ get_header();
             </div>
 
 
-            <!-- CB x KL PORTFOLIO -->
-            <div class="kimberly-project-card">
-
-                <div class="kimberly-project-image">
-                    <img
-                        src="PASTE_PORTFOLIO_SCREENSHOT_URL_HERE"
-                        alt="CB and KL Portfolio Website"
-                        loading="lazy">
-                </div>
-
-                <div class="kimberly-project-details">
-
-                    <span class="kimberly-project-category">
-                        WEB DEVELOPMENT & CONTENT
-                    </span>
-
-                    <h3>CB × KL Portfolio</h3>
-
-                    <p>
-                        Collaborated in developing a portfolio website
-                        by preparing written content, organizing
-                        project descriptions, and presenting the
-                        team's skills and accomplishments.
-                    </p>
-
-                    <div class="kimberly-project-tech">
-                        <span>WordPress</span>
-                        <span>Content Writing</span>
-                        <span>Documentation</span>
-                    </div>
-
-                    <a href="#"
-                        class="kimberly-project-link">
-                        View Portfolio →
-                    </a>
-
-                </div>
-
-            </div>
 
 
             <!-- ACADEMIC DOCUMENTATION -->
@@ -365,7 +346,7 @@ get_header();
 
                 <div class="kimberly-project-image">
                     <img
-                        src="PASTE_DOCUMENTATION_IMAGE_URL_HERE"
+                        src="<?php echo includes_url(); ?>/images/bookbind jorja.jpg"
                         alt="Academic Documentation"
                         loading="lazy">
                 </div>
@@ -391,8 +372,10 @@ get_header();
                         <span>Technical Documentation</span>
                     </div>
 
-                    <a href="#"
-                        class="kimberly-project-link">
+                    <a href="https://drive.google.com/file/d/1kYL0isnxRgL1PujkoGAw6K38lE0MHCq4/view?usp=sharing"
+                        class="kimberly-project-link"
+                        target="_blank"
+                        rel="noopener noreferrer">
                         View Documentation →
                     </a>
 
@@ -416,11 +399,6 @@ get_header();
             easier to understand. Feel free to connect with me
             and explore my work.
         </p>
-
-        <a href="<?php echo esc_url(home_url('/contact-us/')); ?>"
-            class="kimberly-button">
-            Get In Touch
-        </a>
 
     </section>
 

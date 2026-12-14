@@ -153,7 +153,7 @@ get_header();
 
                     <div class="cesar-school-logo">
                         <img
-                            src="<?php echo esc_url(get_theme_file_uri('/images/occ-logo.png')); ?>"
+                            src="<?php echo includes_url(); ?>/images/OCCLOgo.jpg"
                             alt="Opol Community College Logo"
                             loading="lazy">
                     </div>
@@ -197,7 +197,7 @@ get_header();
 
                     <div class="cesar-school-logo">
                         <img
-                            src="<?php echo esc_url(get_theme_file_uri('/images/als-logo.png')); ?>"
+                            src="<?php echo includes_url(); ?>/images/ALS.jpg"
                             alt="Alternative Learning System Logo"
                             loading="lazy">
                     </div>
@@ -215,7 +215,7 @@ get_header();
                         </p>
 
                         <span class="cesar-education-date">
-                            Graduation Year: YOUR YEAR
+                            Graduation Year: 2018
                         </span>
 
                         <span class="cesar-education-status graduated-status">
@@ -241,7 +241,7 @@ get_header();
 
                     <div class="cesar-school-logo">
                         <img
-                            src="<?php echo esc_url(get_theme_file_uri('/images/city-central-logo.png')); ?>"
+                            src="<?php echo includes_url(); ?>/images/city central school.jpg"
                             alt="City Central Elementary School Logo"
                             loading="lazy">
                     </div>
@@ -259,7 +259,7 @@ get_header();
                         </p>
 
                         <span class="cesar-education-date">
-                            Graduation Year: YOUR YEAR
+                            Graduation Year: 2014
                         </span>
 
                         <span class="cesar-education-status graduated-status">
@@ -337,7 +337,7 @@ get_header();
 
                 <div class="cesar-project-image">
                     <img
-                        src="PASTE_FARMERS_SYSTEM_SCREENSHOT_URL_HERE"
+                        src="<?php echo includes_url(); ?>/images/Farmers-logo.png"
                         alt="Farmers Cooperative Management System"
                         loading="lazy">
                 </div>
@@ -362,11 +362,11 @@ get_header();
                         <span>MySQL</span>
                         <span>JavaScript</span>
                     </div>
-
+                    <!--
                     <a href="#"
                         class="cesar-project-link">
                         View Project →
-                    </a>
+                    </a> -->
 
                 </div>
 
@@ -378,8 +378,8 @@ get_header();
 
                 <div class="cesar-project-image">
                     <img
-                        src="PASTE_FLOOD_PROJECT_IMAGE_URL_HERE"
-                        alt="IoT Flood Monitoring System"
+                        src="<?php echo esc_url(includes_url('images/Smart Water Safety Drop Icon.png')); ?>"
+                        alt="IOT Flood Monitoring System"
                         loading="lazy">
                 </div>
 
@@ -403,8 +403,10 @@ get_header();
                         <span>Web Development</span>
                     </div>
 
-                    <a href="#"
-                        class="cesar-project-link">
+                    <a href="https://drive.google.com/file/d/18q6lGP2L1J7J05F7ao5YrKK_Bytt1NJ9/view?usp=sharing"
+                        class="cesar-project-link"
+                        target="_blank"
+                        rel="noopener noreferrer">
                         View Research →
                     </a>
 
@@ -413,46 +415,7 @@ get_header();
             </div>
 
 
-            <!-- CB x KL PORTFOLIO -->
-            <div class="cesar-project-card">
 
-                <div class="cesar-project-image">
-                    <img
-                        src="PASTE_PORTFOLIO_SCREENSHOT_URL_HERE"
-                        alt="CB and KL Portfolio Website"
-                        loading="lazy">
-                </div>
-
-                <div class="cesar-project-details">
-
-                    <span class="cesar-project-category">
-                        WEB DESIGN
-                    </span>
-
-                    <h3>CB × KL Portfolio</h3>
-
-                    <p>
-                        A collaborative portfolio website showcasing
-                        programming, technical writing, projects,
-                        and professional skills.
-                    </p>
-
-                    <div class="cesar-project-tech">
-                        <span>WordPress</span>
-                        <span>PHP</span>
-                        <span>CSS</span>
-                    </div>
-
-                    <a href="#"
-                        class="cesar-project-link">
-                        View Portfolio →
-                    </a>
-
-                </div>
-
-            </div>
-
-        </div>
 
     </section>
 
@@ -465,12 +428,6 @@ get_header();
         <p>
             Thank you for visiting my profile. Feel free to connect
             with me and explore my work.
-        </p>
-
-        <a href="<?php echo esc_url(home_url('/contact-us/')); ?>"
-            class="cesar-button">
-            Get In Touch
-        </a>
 
     </section>
 

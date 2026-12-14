@@ -554,8 +554,8 @@ a {
 
 /* Profile image */
 .profile-circle img {
-    width: 150px;
-    height: 150px;
+    width: 160px;
+    height: 160px;
     max-width: none;
     flex-shrink: 0;
     object-fit: cover;
@@ -638,8 +638,8 @@ a {
     }
 
     .profile-circle img {
-        width: 120px;
-        height: 120px;
+        width: 130px;
+        height: 130px;
     }
 
     .profile-item h3 {
